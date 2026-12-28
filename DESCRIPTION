@@ -21,6 +21,7 @@ Authors@R: c(
   )
 Description: Provides C and C++ hdf5 libraries.
 License: Artistic-2.0
+SystemRequirements: libcurl, OpenSSL, zlib
 Copyright: vendor/hdf5/COPYING
 LazyLoad: true
 VignetteBuilder: knitr
